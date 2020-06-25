@@ -33,7 +33,7 @@
         1. Change directory to Fortify Java bin.
             1. `cd "%ProgramFiles%\Fortify\Fortify_SCA_and_Apps_19.2.1\jre\bin"`
         1. Add SSL proxy certificate to keystore.
-            1. `keytool -import -alias "Enterprise Proxy" -keystore ..\lib\security\cacerts -noprompt -storepass "changeit" -file "Folder\Path\To\Your\CertFile.cer"`
+            1. `keytool -import -trustcacerts -keystore ..\lib\security\cacerts -noprompt -storepass "changeit" -alias "Enterprise Proxy" -file "Folder\Path\To\Your\CertFile.cer"`
 1. Reference article:
     1. [Error downloading security content](https://community.microfocus.com/t5/Fortify-User-Discussions/Error-downloading-security-content/td-p/1605486)
 1. Script:
