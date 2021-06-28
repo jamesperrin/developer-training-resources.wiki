@@ -29,9 +29,9 @@
         1. Click **`OK`**.
         1. Close the browser.
     1. Add SSL proxy certificate to Fortify keystore.
-        1. Open a Windows command prompt as Administrator.
+        1. Open a Windows command prompt as **Administrator**.
         1. Change directory to Fortify Java bin.
-            1. `cd "%ProgramFiles%\Fortify\Fortify_SCA_and_Apps_19.2.1\jre\bin"`
+            1. `cd "%ProgramFiles%\Fortify\Fortify_SCA_and_Apps_X.X.X\jre\bin"`
         1. Add SSL proxy certificate to keystore.
             1. `keytool -import -trustcacerts -keystore ..\lib\security\cacerts -noprompt -storepass "changeit" -alias "Enterprise Proxy" -file "Folder\Path\To\Your\CertFile.cer"`
 1. Reference article:
