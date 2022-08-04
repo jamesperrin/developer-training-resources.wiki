@@ -1,6 +1,6 @@
 Welcome to the **developer-training-resources** wiki!
 
-[Please create an issue to request Wiki changes](https://github.com/jamesperrin/developer-training-resources/issues)
+[Please create an issue to request Wiki changes.](https://github.com/jamesperrin/developer-training-resources/issues)
 
 * **Applications**
   * [Fortify](./Fortify)
