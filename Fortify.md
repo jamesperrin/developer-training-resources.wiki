@@ -37,4 +37,5 @@
 1. Reference article:
     1. [Error downloading security content](https://community.microfocus.com/t5/Fortify-User-Discussions/Error-downloading-security-content/td-p/1605486)
 1. Script:
-    1. [Windows Batch script file, install_proxy_cert_fortify.bat](https://gist.github.com/jamesperrin/7f731d244b2757047c3875967c72b486)
+    1. [Windows PowerShell script file, fortify_install_proxy_cert.ps1](https://gist.github.com/jamesperrin/d599f778f11583f960f229553dfe1762)
+    1. [Windows Bash script file, fortify_install_proxy_cert.sh](https://gist.github.com/jamesperrin/7f731d244b2757047c3875967c72b486)
